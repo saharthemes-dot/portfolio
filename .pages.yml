@@ -1,0 +1,35 @@
+# تنظیمات Pages CMS: پنل مدیریت نمونه‌کارها روی موبایل
+media:
+  - name: works
+    label: تصاویر نمونه‌کار
+    input: img/works
+    output: /img/works
+
+content:
+  - name: portfolio
+    label: نمونه‌کارها
+    type: file
+    path: data/portfolio.json
+    format: json
+    fields:
+      - name: works
+        label: لیست نمونه‌کارها
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: عنوان
+            type: string
+          - name: category
+            label: دسته‌بندی
+            type: select
+            options:
+              values: [گرافیک, لوگو, بنر, پوستر, شبکه اجتماعی, رابط کاربری, سایر]
+          - name: image
+            label: تصویر
+            type: image
+            options:
+              media: works
+          - name: date
+            label: تاریخ (برای ترتیب نمایش، جدیدترین اول)
+            type: date

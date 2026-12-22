@@ -1,0 +1,701 @@
+/* =====================================================
+   SAHAR KNOWLEDGE
+===================================================== */
+
+.sahar-knowledge {
+
+    direction: rtl;
+
+    position: relative;
+
+    width: 100%;
+
+    padding: 110px 0;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 15% 30%,
+            rgba(218, 75, 208, .07),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 85% 70%,
+            rgba(158, 54, 187, .08),
+            transparent 30%
+        ),
+        #0b0615;
+
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.sahar-knowledge-container {
+
+    width: 100%;
+
+    max-width: 1440px;
+
+    margin: 0 auto;
+
+    padding: 0 70px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.sahar-knowledge-header {
+
+    text-align: center;
+
+    max-width: 650px;
+
+    margin: 0 auto 60px;
+
+}
+
+
+.sahar-knowledge-label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #e968d0;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    direction: ltr;
+
+}
+
+
+.sahar-knowledge-header h2 {
+
+    margin: 0;
+
+    color: #fff;
+
+    font-size: 40px;
+
+    font-weight: 800;
+
+    line-height: 1.5;
+
+}
+
+
+.sahar-knowledge-header h2 span {
+
+    color: #e968d0;
+
+}
+
+
+.sahar-knowledge-header p {
+
+    margin: 15px auto 0;
+
+    color: rgba(244, 229, 246, .50);
+
+    font-size: 12px;
+
+    line-height: 2;
+
+}
+
+
+/* =====================================================
+   GRID
+===================================================== */
+
+.sahar-knowledge-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.sahar-knowledge-card {
+
+    position: relative;
+
+    min-height: 205px;
+
+    padding: 28px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 22px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(48, 24, 66, .72),
+            rgba(20, 10, 31, .78)
+        );
+
+    border:
+        1px solid
+        rgba(232, 103, 210, .13);
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255,255,255,.025),
+        0 15px 45px
+        rgba(0,0,0,.16);
+
+    backdrop-filter: blur(14px);
+
+    -webkit-backdrop-filter: blur(14px);
+
+    transition:
+        transform .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+
+}
+
+
+/* نور داخل کارت */
+
+.sahar-knowledge-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+
+    height: 180px;
+
+    top: -100px;
+
+    right: -80px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(229, 88, 211, .13),
+            transparent 70%
+        );
+
+    pointer-events: none;
+
+}
+
+
+.sahar-knowledge-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color:
+        rgba(232, 103, 210, .32);
+
+    box-shadow:
+        0 20px 55px
+        rgba(0,0,0,.25),
+        0 0 35px
+        rgba(220,70,205,.06);
+
+}
+
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.sahar-knowledge-icon {
+
+    position: relative;
+
+    z-index: 2;
+
+    flex: 0 0 58px;
+
+    width: 58px;
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 16px;
+
+    color: #ee72d5;
+
+    font-size: 25px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(237,104,214,.13),
+            rgba(80,35,90,.20)
+        );
+
+    border:
+        1px solid
+        rgba(235,105,214,.24);
+
+    box-shadow:
+        0 0 25px
+        rgba(230,85,208,.07);
+
+}/* =====================================================
+   CONTENT
+===================================================== */
+
+.sahar-knowledge-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    flex: 1;
+
+}
+
+
+.sahar-knowledge-number {
+
+    display: block;
+
+    margin-bottom: 3px;
+
+    color:
+        rgba(232,103,210,.55);
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    direction: ltr;
+
+}
+
+
+.sahar-knowledge-content h3 {
+
+    margin: 0 0 10px;
+
+    color: #fff;
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    line-height: 1.6;
+
+}
+
+
+.sahar-knowledge-content p {
+
+    margin: 0;
+
+    max-width: 580px;
+
+    color:
+        rgba(240,224,244,.55);
+
+    font-size: 11px;
+
+    line-height: 2.15;
+
+}
+
+
+/* =====================================================
+   TAGS
+===================================================== */
+
+.sahar-knowledge-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-top: 17px;
+
+}
+
+
+.sahar-knowledge-tags span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 75px;
+
+    height: 30px;
+
+    padding: 0 14px;
+
+    box-sizing: border-box;
+
+    border-radius: 20px;
+
+    color: rgba(242,220,242,.72);
+
+    background:
+        rgba(255,255,255,.035);
+
+    border:
+        1px solid
+        rgba(232,103,210,.14);
+
+    font-size: 9px;
+
+    line-height: 1;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+    direction: rtl;
+
+    transition:
+        .3s ease;
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.sahar-knowledge-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 65px;
+
+}
+
+
+.sahar-knowledge-footer span {
+
+    width: 70px;
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(232,103,210,.30)
+        );
+
+}
+
+
+.sahar-knowledge-footer span:last-child {
+
+    transform: rotate(180deg);
+
+}
+
+
+.sahar-knowledge-footer p {
+
+    margin: 0;
+
+    color:
+        rgba(240,224,244,.40);
+
+    font-size: 15px;
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 950px) {
+
+    .sahar-knowledge-container {
+
+        padding: 0 35px;
+
+    }
+
+
+    .sahar-knowledge-grid {
+
+        gap: 14px;
+
+    }
+
+
+    .sahar-knowledge-card {
+
+        padding: 22px;
+
+        gap: 15px;
+
+    }
+
+
+    .sahar-knowledge-content h3 {
+
+        font-size: 17px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .sahar-knowledge {
+
+        padding: 75px 0;
+
+    }
+
+
+    .sahar-knowledge-container {
+
+        width: calc(100% - 30px);
+
+        padding: 0;
+
+    }
+
+
+    .sahar-knowledge-header {
+
+        margin-bottom: 35px;
+
+    }
+
+
+    .sahar-knowledge-label {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+
+    .sahar-knowledge-header h2 {
+
+        font-size: 29px;
+
+    }
+
+
+    .sahar-knowledge-header p {
+
+        font-size: 9px;
+
+        line-height: 2.1;
+
+    }
+
+
+    /* یک ستون در موبایل */
+
+    .sahar-knowledge-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+    }
+
+
+    .sahar-knowledge-card {
+
+        min-height: auto;
+
+        padding: 19px;
+
+        gap: 14px;
+
+        border-radius: 16px;
+
+    }
+
+
+    .sahar-knowledge-icon {
+
+        flex: 0 0 45px;
+
+        width: 45px;
+
+        height: 45px;
+
+        border-radius: 13px;
+
+        font-size: 19px;
+
+    }
+
+
+    .sahar-knowledge-number {
+
+        font-size: 8px;
+
+    }
+
+
+    .sahar-knowledge-content h3 {
+
+        margin-bottom: 7px;
+
+        font-size: 15px;
+
+    }
+
+
+    .sahar-knowledge-content p {
+
+        font-size: 9px;
+
+        line-height: 2;
+
+    }
+
+
+    .sahar-knowledge-tags {
+
+        gap: 5px;
+
+        margin-top: 12px;
+
+    }
+
+
+    .sahar-knowledge-tags span {
+
+        min-height: 22px;
+
+        padding: 0 8px;
+
+        font-size: 7px;
+
+    }
+
+
+    .sahar-knowledge-footer {
+
+        margin-top: 40px;
+
+        gap: 9px;
+
+    }
+
+
+    .sahar-knowledge-footer span {
+
+        width: 35px;
+
+    }.sahar-knowledge-footer p {
+
+        font-size: 8px;
+
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .sahar-knowledge-container {
+
+        width: calc(100% - 22px);
+
+    }
+
+
+    .sahar-knowledge-header h2 {
+
+        font-size: 26px;
+
+    }
+
+
+    .sahar-knowledge-card {
+
+        padding: 16px;
+
+    }
+
+
+    .sahar-knowledge-icon {
+
+        flex-basis: 40px;
+
+        width: 40px;
+
+        height: 40px;
+
+        font-size: 17px;
+
+    }
+
+
+    .sahar-knowledge-content h3 {
+
+        font-size: 14px;
+
+    }
+
+}

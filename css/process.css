@@ -1,0 +1,969 @@
+/* =====================================================
+   SAHAR PROCESS
+===================================================== */
+
+.sahar-process {
+    direction: rtl;
+    position: relative;
+    width: 100%;
+    min-height: 410px;
+    padding: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    border-radius: 30px;
+
+    background:
+        radial-gradient(
+            circle at 78% 50%,
+            rgba(184, 67, 210, .12),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(109, 49, 160, .12),
+            transparent 32%
+        ),
+        linear-gradient(
+            110deg,
+            #120d24 0%,
+            #18112d 50%,
+            #100b20 100%
+        );
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+        0 25px 80px rgba(0,0,0,.35),
+        inset 0 1px 0 rgba(255,255,255,.04);
+}
+
+
+/* =====================================================
+   BACKGROUND GLOW
+===================================================== */
+
+.process-glow {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    filter: blur(70px);
+    opacity: .3;
+}
+
+.glow-one {
+    width: 300px;
+    height: 300px;
+    right: 30%;
+    top: -210px;
+    background: rgba(205,67,211,.35);
+
+    animation: glowOne 9s ease-in-out infinite;
+}
+
+.glow-two {
+    width: 230px;
+    height: 230px;
+    left: 5%;
+    bottom: -170px;
+    background: rgba(94,50,166,.3);
+
+    animation: glowTwo 11s ease-in-out infinite;
+}
+
+@keyframes glowOne {
+    0%,100% {
+        transform: translate(0,0);
+    }
+
+    50% {
+        transform: translate(-25px,35px);
+    }
+}
+
+@keyframes glowTwo {
+    0%,100% {
+        transform: translate(0,0);
+    }
+
+    50% {
+        transform: translate(30px,-25px);
+    }
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.process-intro {
+    position: absolute;
+
+    left: 45px;
+    top: 65px;
+
+    width: 285px;
+
+    z-index: 20;
+
+    text-align: right;
+}
+
+.process-label {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #e96bce;
+
+    font-size: 21px  !important;
+
+    font-weight: 700;
+}
+
+.process-intro h2 {
+    margin: 0;
+
+    color: #f5edf7;
+
+    font-size: 34px;
+
+    line-height: 1.65;
+
+    font-weight: 700;
+
+    letter-spacing: -1px;
+}
+
+.intro-line {
+    width: 45px;
+    height: 2px;
+
+    margin-top: 18px;
+
+    background: #d95bc5;
+
+    box-shadow:
+        0 0 12px rgba(226,91,207,.7);
+}
+
+
+/* =====================================================
+   PROCESS AREA
+===================================================== */
+
+.process-area {
+
+    position: absolute;
+
+    left: 345px;
+    right: 285px;
+
+    top: 185px;
+
+    height: 190px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    direction: ltr;
+
+    z-index: 10;
+}
+
+
+/* =====================================================
+   LINE
+===================================================== */
+
+.process-line {
+
+    position: absolute;
+
+    /*
+       دایره 66px است
+       بنابراین مرکز آن:
+       top + 33px
+    */
+
+    left: 33px;
+    right: 33px;
+
+    top: 33px;
+
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(220,76,200,.15),
+            #d95bc7 10%,
+            #ee72d5 50%,
+            #d95bc7 90%,
+            rgba(220,76,200,.15)
+        );
+
+    box-shadow:
+        0 0 10px rgba(226,86,207,.55);
+
+    z-index: 2;
+}
+
+
+/* نور متحرک از 01 به 05 */
+
+.process-line::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: -5px;
+
+    width: 55px;
+    height: 12px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(255,166,237,1),
+            rgba(238,92,212,.65) 35%,
+            transparent 75%
+        );
+
+    filter: blur(1px);
+
+    animation:
+        timelineLight 3.5s linear infinite;
+}
+
+@keyframes timelineLight {
+
+    0% {
+        left: 0;
+        opacity: 0;
+    }
+
+    8% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }100% {
+        left: calc(100% - 55px);
+        opacity: 0;
+    }
+}
+
+
+/* =====================================================
+   STEP
+===================================================== */
+
+.process-step {
+
+    position: relative;
+
+    width: 145px;
+
+    flex: 0 0 145px;
+
+    text-align: center;
+
+    direction: rtl;
+}
+
+
+/* =====================================================
+   CIRCLE
+===================================================== */
+
+.step-circle {
+
+    position: relative;
+
+    width: 66px;
+    height: 66px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            #261939 0%,
+            #130e25 75%
+        );
+
+    border:
+        1px solid rgba(230,99,214,.48);
+
+    box-shadow:
+
+        0 0 0 7px rgba(201,70,190,.025),
+
+        0 0 25px rgba(226,76,204,.22);
+
+    z-index: 5;
+
+    transition: .35s ease;
+}
+
+
+.step-circle::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: -7px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid rgba(228,92,214,.15);
+}
+
+
+.step-circle svg {
+
+    width: 28px;
+    height: 28px;
+
+    fill: none;
+
+    stroke: #e96bce;
+
+    stroke-width: 1.5;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    filter:
+        drop-shadow(
+            0 0 7px rgba(235,91,215,.6)
+        );
+}
+
+
+.process-step:hover .step-circle {
+
+    transform:
+        translateY(-5px)
+        scale(1.07);
+
+    border-color:
+        rgba(255,129,229,.8);
+
+    box-shadow:
+
+        0 0 0 9px rgba(211,66,196,.04),
+
+        0 0 38px rgba(231,79,210,.38);
+}
+
+
+/* =====================================================
+   TEXT
+===================================================== */
+
+.step-content {
+    position: relative;
+    z-index: 10;
+}
+
+.step-number {
+
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #e86dce;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+
+.step-content h3 {
+
+    margin: 0 0 8px;
+
+    color: #f3eaf5;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    font-weight: 700;
+}
+
+
+.step-content p {
+
+    margin: 0 auto;
+
+    max-width: 150px;
+
+    color: rgba(237,227,241,.52);
+
+    font-size: 10px;
+
+    line-height: 2;
+
+}
+
+
+/* =====================================================
+   PORTAL
+===================================================== */
+
+.process-portal {
+
+    position: absolute;
+
+    right: -15px;
+    bottom: 0;
+
+    width: 270px;
+    height: 350px;
+
+    z-index: 3;
+
+    pointer-events: none;
+}
+
+
+.portal-glow {
+
+    position: absolute;
+
+    right: 25px;
+    top: 30px;
+
+    width: 210px;
+    height: 260px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(215,84,211,.14);
+
+    filter:
+        blur(55px);
+}
+
+
+.portal {
+
+    position: absolute;
+
+    right: 15px;
+    bottom: -10px;
+
+    width: 150px;
+    height: 330px;
+
+    border-radius:
+        80px 80px 0 0;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            rgba(214,95,209,.22),
+            rgba(96,45,121,.12) 55%,
+            rgba(30,16,46,.08)
+        );
+
+    border:
+        1px solid rgba(237,129,226,.24);
+
+    box-shadow:
+
+        0 0 25px rgba(229,94,215,.14),
+
+        inset 0 0 35px rgba(225,98,214,.1);
+
+    overflow: hidden;
+}
+
+
+.portal::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 8px;
+
+    border-radius:
+        72px 72px 0 0;
+
+    border:
+        1px solid rgba(255,173,242,.13);
+
+    background:
+
+        radial-gradient(
+            circle at 50% 38%,
+            rgba(255,141,231,.2),
+            transparent 22%
+        );
+}
+
+
+/* =====================================================
+   MOON
+===================================================== */
+
+.portal-moon {
+
+    position: absolute;
+
+    width: 65px;
+    height: 65px;
+
+    top: 105px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background:radial-gradient(
+            circle at 30% 28%,
+            #ffb8ed,
+            #e866ce 35%,
+            #913f99 70%,
+            #54265f 100%
+        );
+
+    box-shadow:
+
+        0 0 20px rgba(241,105,217,.6),
+
+        0 0 50px rgba(215,71,205,.3);
+
+    animation:
+        moonFloat 5s ease-in-out infinite;
+}
+
+
+@keyframes moonFloat {
+
+    0%,100% {
+        transform:
+            translateX(-50%)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateX(-50%)
+            translateY(-7px);
+    }
+}
+
+
+/* =====================================================
+   FLOOR
+===================================================== */
+
+.portal-floor {
+
+    position: absolute;
+
+    left: 15px;
+    right: 15px;
+    bottom: 0;
+
+    height: 105px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 8px;
+
+    transform:
+        perspective(180px)
+        rotateX(50deg);
+}
+
+
+.portal-floor span {
+
+    display: block;
+
+    height: 8px;
+
+    border-radius: 2px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            rgba(204,104,207,.04),
+            rgba(242,134,226,.45),
+            rgba(204,104,207,.04)
+        );
+
+    box-shadow:
+        0 0 9px rgba(226,94,214,.25);
+}
+
+
+.portal-floor span:nth-child(1) {
+    width: 40px;
+}
+
+.portal-floor span:nth-child(2) {
+    width: 58px;
+}
+
+.portal-floor span:nth-child(3) {
+    width: 78px;
+}
+
+.portal-floor span:nth-child(4) {
+    width: 102px;
+}
+
+.portal-floor span:nth-child(5) {
+    width: 130px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1150px) {
+
+    .sahar-process {
+        min-height: 430px;
+    }
+
+    .process-intro {
+        left: 25px;
+        width: 235px;
+    }
+
+    .process-intro h2 {
+        font-size: 27px;
+    }
+
+    .process-area {
+        left: 270px;
+        right: 210px;
+        top: 190px;
+    }
+
+    .process-step {
+        width: 115px;
+        flex-basis: 115px;
+    }
+
+    .step-content h3 {
+        font-size: 13px;
+    }
+
+    .step-content p {
+        font-size: 9px;
+    }
+
+    .process-portal {
+        opacity: .55;
+        right: -35px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 767px) {
+
+    .sahar-process {
+
+        min-height: auto;
+
+        padding: 30px 20px 35px;
+
+        border-radius: 24px;
+    }
+
+
+    /* عنوان */
+
+    .process-intro {
+
+        position: relative;
+
+        left: auto;
+        top: auto;
+
+        width: 100%;
+
+        margin-bottom: 40px;
+
+        text-align: right;
+    }
+
+
+    .process-label {
+        font-size: 13px;
+    }
+
+
+    .process-intro h2 {
+
+        font-size: 24px;
+
+        line-height: 1.65;
+    }
+
+
+    /* دروازه */
+
+    .process-portal {
+
+        width: 190px;
+
+        height: 270px;
+
+        right: -85px;
+
+        top: 100px;
+
+        bottom: auto;
+
+        opacity: .12;
+    }
+
+
+    /* تایم‌لاین */
+
+    .process-area {
+
+        position: relative;
+
+        left: auto;
+        right: auto;
+        top: auto;
+
+        width: 100%;
+
+        height: auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 30px;
+
+        direction: rtl;
+    }
+
+
+    /* خط عمودی */
+
+    .process-line {
+
+        position: absolute;
+
+        left: 25px;
+
+        right: auto;
+
+        top: 25px;
+
+        bottom: 25px;
+
+        width: 1px;
+
+        height: auto;
+
+        background:
+
+            linear-gradient(
+                180deg,
+                transparent,
+                #df62cc 8%,
+                #df62cc 92%,
+                transparent
+            );
+    }
+
+
+    .process-line::after {
+
+        left: -3px;
+
+        top: 0;
+
+        width: 7px;
+
+        height: 35px;
+
+        animation:
+            mobileTimeline 3.5s linear infinite;
+    }
+
+
+    @keyframes mobileTimeline {
+
+        0% {
+            top: 0;
+            opacity: 0;
+        }8% {
+            opacity: 1;
+        }
+
+        90% {
+            opacity: 1;
+        }
+
+        100% {
+            top: calc(100% - 35px);
+            opacity: 0;
+        }
+    }
+
+
+    /* مرحله */
+
+    .process-step {
+
+        width: 100%;
+
+        flex: none;
+
+        min-height: 65px;
+
+        display: flex;
+
+        flex-direction: row-reverse;
+
+        align-items: flex-start;
+
+        gap: 17px;
+
+        text-align: right;
+    }
+
+
+    .step-circle {
+
+        width: 52px;
+        height: 52px;
+
+        flex: 0 0 52px;
+
+        margin: 0;
+    }
+
+
+    .step-circle svg {
+
+        width: 23px;
+        height: 23px;
+    }
+
+
+    .step-content {
+
+        flex: 1;
+
+        padding-top: 1px;
+    }
+
+
+    .step-content h3 {
+
+        font-size: 14px;
+
+        margin-bottom: 5px;
+    }
+
+
+    .step-content p {
+
+        max-width: none;
+
+        font-size: 10px;
+
+        line-height: 1.9;
+    }
+
+
+    .intro-line {
+        margin-top: 15px;
+    }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 430px) {
+
+    .sahar-process {
+        padding: 25px 15px 30px;
+    }
+
+    .process-intro h2 {
+        font-size: 22px;
+    }
+
+    .process-area {
+        gap: 25px;
+    }
+
+    .process-step {
+        gap: 14px;
+    }
+
+    .step-circle {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+    }
+
+    .step-content h3 {
+        font-size: 13px;
+    }
+
+    .step-content p {
+        font-size: 9px;
+    }
+
+    .process-line {
+        left: 23px;
+    }
+}

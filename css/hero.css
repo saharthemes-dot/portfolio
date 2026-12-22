@@ -1,0 +1,1389 @@
+/* =====================================================
+   SAHAR HERO
+===================================================== */
+
+.sahar-hero {
+
+    direction: rtl;
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 680px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 68% 48%,
+            rgba(196, 57, 204, 0.16),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 95% 10%,
+            rgba(221, 78, 210, 0.10),
+            transparent 28%
+        ),
+        linear-gradient(
+            115deg,
+            #090513 0%,
+            #11091d 48%,
+            #180a28 100%
+        );
+
+    border-radius: 26px;
+
+    border: 1px solid rgba(255,255,255,.06);
+
+    box-sizing: border-box;
+
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.sahar-hero-inner {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: min(1380px, 92%);
+
+    min-height: 680px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(420px, .9fr)
+        minmax(620px, 1.2fr);
+
+    align-items: center;
+
+    gap: 35px;
+
+}
+
+
+/* =====================================================
+   TEXT
+===================================================== */
+
+.sahar-hero-text {
+
+    position: relative;
+
+    z-index: 10;
+
+    text-align: right;
+
+    padding: 30px 0;
+
+}
+
+
+.sahar-eyebrow {
+
+    display: block;
+
+    margin-bottom: 18px;
+
+    color: #ed72d2;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    line-height: 1.8;
+
+}
+
+
+.sahar-hero-text h1 {
+
+    margin: 0;
+
+    padding: 0;
+
+    color: #faf5fb;
+
+    font-size: clamp(38px, 4vw, 58px);
+
+    font-weight: 800;
+
+    line-height: 1.55;
+
+    letter-spacing: -1.5px;
+
+}
+
+
+.sahar-hero-text h1 span {
+
+    color: #ee67d0;
+font-size: 35px;
+    text-shadow:
+        0 0 22px
+        rgba(238,103,208,.28);
+
+}
+
+
+.sahar-hero-text > p {
+
+    width: min(560px, 100%);
+
+    margin: 22px 0 0;
+
+    color: rgba(245,232,247,.64);
+
+    font-size: 15px;
+
+    line-height: 2.2;
+
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.sahar-hero-buttons {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    gap: 13px;
+
+    margin-top: 30px;
+
+}
+
+
+.sahar-hero-buttons a {
+
+    height: 52px;
+
+    padding: 0 19px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    border-radius: 11px;
+
+    box-sizing: border-box;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        background .3s ease;
+
+}
+
+
+.sahar-primary-btn {
+
+    color: #250c25 !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff9ae7,
+            #df5bc5
+        );
+
+    box-shadow:
+        0 10px 30px
+        rgba(224,76,196,.22);
+
+}
+
+
+.sahar-primary-btn:hover {
+
+    color: #250c25 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px
+        rgba(224,76,196,.35);
+
+}
+
+
+.sahar-secondary-btn {
+
+    color: #f4e9f5 !important;
+
+    background:
+        rgba(255,255,255,.025);
+
+    border:
+        1px solid
+        rgba(237,104,216,.35);
+
+}
+
+
+.sahar-secondary-btn:hover {
+
+    color: #fff !important;
+
+    transform: translateY(-3px);
+
+    background:
+        rgba(224,76,201,.08);
+
+}
+
+
+/* =====================================================
+   NOTE
+===================================================== */
+
+.sahar-hero-note {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 38px;
+
+}
+
+
+.sahar-note-icon {
+
+    flex: 0 0 auto;
+
+    width: 31px;
+
+    height: 31px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #ff70d5;
+
+    font-size: 20px;
+
+    text-shadow:
+        0 0 13px
+        rgba(255,94,215,.8);
+
+}
+
+
+.sahar-hero-note strong {
+
+    display: block;
+
+    color: #eee2f0;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+}
+
+
+.sahar-hero-note small {display: block;
+
+    margin-top: 2px;
+
+    color: rgba(239,225,242,.46);
+
+    font-size: 10px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =====================================================
+   VISUAL
+===================================================== */
+
+.sahar-hero-visual {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 620px;
+
+}
+
+
+/* =====================================================
+   GLOW
+===================================================== */
+
+.sahar-glow {
+
+    position: absolute;
+
+    width: 410px;
+
+    height: 410px;
+
+    top: 48%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(229,75,215,.35) 0%,
+            rgba(175,45,187,.18) 42%,
+            transparent 70%
+        );
+
+    filter: blur(22px);
+
+    z-index: 1;
+
+}
+
+
+/* =====================================================
+   ORBITS
+===================================================== */
+
+.sahar-orbit {
+
+    position: absolute;
+
+    top: 48%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(228,91,218,.16);
+
+    pointer-events: none;
+
+}
+
+
+.orbit-1 {
+
+    width: 550px;
+
+    height: 550px;
+
+}
+
+
+.orbit-2 {
+
+    width: 445px;
+
+    height: 445px;
+
+    border-color:
+        rgba(228,91,218,.12);
+
+}
+
+
+.orbit-3 {
+
+    width: 350px;
+
+    height: 350px;
+
+    border-color:
+        rgba(228,91,218,.09);
+
+}
+
+
+/* =====================================================
+   PERSON
+===================================================== */
+
+.sahar-person {
+
+    position: absolute;
+
+    z-index: 5;
+
+    left: 50%;
+
+    bottom: 0;
+
+    transform:
+        translateX(-50%);
+
+    width: 490px;
+
+    height: 610px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: center;
+
+}
+
+
+.sahar-person img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    object-position: center bottom;
+
+    filter:
+        drop-shadow(
+            0 20px 35px
+            rgba(185,53,202,.28)
+        );
+
+}
+
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+.sahar-card {
+
+    position: absolute;
+
+    z-index: 10;
+
+    box-sizing: border-box;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(94,45,116,.52),
+            rgba(29,14,46,.76)
+        );
+
+    border:
+        1px solid
+        rgba(237,105,220,.34);
+
+    border-radius: 19px;
+
+    backdrop-filter:
+        blur(16px);
+
+    -webkit-backdrop-filter:
+        blur(16px);
+
+    box-shadow:
+        0 18px 45px
+        rgba(0,0,0,.25),
+        inset 0 1px 0
+        rgba(255,255,255,.06);
+
+}
+
+
+/* =====================================================
+   CARD ICON
+===================================================== */
+
+.sahar-card-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 12px;
+
+    border-radius: 50%;
+
+    color: #ef78d7;
+
+    border:
+        1px solid
+        rgba(238,105,218,.42);
+
+    background:
+        rgba(233,88,211,.07);
+
+}
+
+
+/* =====================================================
+   DESIGN CARD
+===================================================== */
+
+.sahar-design-card {
+
+    top: 38px;
+
+    right: 10px;
+
+    width: 175px;
+
+    min-height: 200px;
+
+    padding: 20px;
+
+}
+
+
+.sahar-design-card > span {
+
+    display: block;
+
+    color: rgba(244,229,246,.58);
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+}
+
+
+.sahar-design-card strong {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color: #fff5fd;
+
+    font-size: 19px;
+
+    line-height: 1.8;
+
+}
+
+
+.sahar-design-card > b {
+
+    position: absolute;
+
+    left: 20px;
+
+    bottom: 18px;
+
+    color: #ff6bd3;
+
+    font-size: 17px;
+
+    text-shadow:
+        0 0 12px
+        rgba(255,80,211,.7);
+
+}
+
+
+/* =====================================================
+   EXPERIENCE CARD
+===================================================== */.sahar-experience-card {
+
+    left: 5px;
+
+    bottom: 45px;
+
+    width: 170px;
+
+    min-height: 190px;
+
+    padding: 20px;
+
+}
+
+
+.sahar-experience-card > span {
+
+    display: block;
+
+    color: rgba(244,229,246,.58);
+
+    font-size: 12px;
+
+}
+
+
+.sahar-number {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color: #ed69cf;
+
+    font-size: 22px;
+
+    line-height: 1.8;
+
+}
+
+
+.sahar-experience-card small {
+
+    display: block;
+
+    margin-top: 5px;
+
+    color: rgba(240,225,243,.55);
+
+    font-size: 11px;
+
+    line-height: 2;
+
+}
+
+
+/* =====================================================
+   SKILLS CARD
+===================================================== */
+
+.sahar-skills-card {
+
+    right: 0;
+
+    bottom: 42px;
+
+    width: 155px;
+
+    padding: 21px;
+
+}
+
+
+.sahar-skills-card h3 {
+
+    margin: 0 0 15px;
+
+    color: #fff5fd;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+}
+
+
+.sahar-skills-card ul {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+
+}
+
+
+.sahar-skills-card li {
+
+    position: relative;
+
+    padding-right: 14px;
+
+    margin-bottom: 10px;
+
+    color: rgba(243,228,246,.62);
+
+    font-size: 11px;
+
+    line-height: 1.8;
+
+}
+
+
+.sahar-skills-card li:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+.sahar-skills-card li::before {
+
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+
+    top: 9px;
+
+    width: 5px;
+
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: #ec68cf;
+
+    box-shadow:
+        0 0 8px
+        rgba(238,93,208,.7);
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .sahar-hero-inner {
+
+        grid-template-columns:
+            minmax(350px, .85fr)
+            minmax(500px, 1.15fr);
+
+        gap: 10px;
+
+    }
+
+
+    .sahar-hero-text h1 {
+
+        font-size: 43px;
+
+    }
+
+
+    .sahar-person {
+
+        width: 430px;
+
+        height: 570px;
+
+    }
+
+
+    .orbit-1 {
+
+        width: 490px;
+
+        height: 490px;
+
+    }
+
+
+    .orbit-2 {
+
+        width: 395px;
+
+        height: 395px;
+
+    }
+
+
+    .orbit-3 {
+
+        width: 310px;
+
+        height: 310px;
+
+    }
+
+
+    .sahar-design-card {
+
+        right: 0;
+
+    }
+
+}
+
+
+/* =====================================================
+   TABLET / MOBILE
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .sahar-hero {
+
+        min-height: auto;
+
+    }
+
+
+    .sahar-hero-inner {
+
+        width: 92%;
+
+        min-height: auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 0;
+
+        padding:
+            55px 0 45px;
+
+    }
+
+
+    .sahar-hero-text {
+
+        width: 100%;
+
+        text-align: center;
+
+        padding: 0;
+
+    }
+
+
+    .sahar-hero-text > p {
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+
+    .sahar-hero-buttons {
+
+        justify-content: center;
+
+    }
+
+
+    .sahar-hero-note {
+
+        justify-content: center;
+
+    }
+
+
+    /* ---------------------------------------------
+       visual
+    --------------------------------------------- */
+
+    .sahar-hero-visual {
+
+        width: 100%;
+
+        height: 700px;
+
+        margin-top: 30px;
+
+    }
+
+
+    .sahar-person {
+
+        width: 430px;
+
+        height: 570px;
+
+    }
+
+
+    .sahar-design-card {
+
+        right: 0;
+
+        top: 35px;
+
+    }
+
+
+    .sahar-experience-card {
+
+        left: 0;
+
+        bottom: 40px;
+
+    }
+
+
+    .sahar-skills-card {
+
+        right: 0;
+
+        bottom: 40px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+/* =====================================================
+   MOBILE - FINAL CLEAN VERSION
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .sahar-hero {
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .sahar-hero-inner {
+        width: calc(100% - 28px);
+        padding-top: 40px;
+        padding-bottom: 35px;
+    }
+
+
+    /* =========================
+       TEXT
+    ========================== */
+
+    .sahar-eyebrow {
+        font-size: 10px;
+        margin-bottom: 10px;
+    }
+
+    .sahar-hero-text h1 {
+        font-size: 27px;
+        line-height: 1.7;
+        letter-spacing: -.7px;
+    }
+
+    .sahar-hero-text > p {
+        font-size: 10px;
+        line-height: 2.1;
+        margin-top: 13px;
+    }
+
+    .sahar-hero-buttons {
+        gap: 8px;
+        margin-top: 22px;
+    }
+
+    .sahar-hero-buttons a {
+        height: 45px;
+        padding: 0 12px;
+        font-size: 10px;
+    }
+
+    .sahar-hero-note {
+        margin-top: 23px;
+    }
+
+    .sahar-hero-note strong {
+        font-size: 9px;
+    }
+
+    .sahar-hero-note small {
+        font-size: 8px;
+    }
+
+
+    /* =========================
+       VISUAL AREA
+    ========================== */
+
+    .sahar-hero-visual {
+
+        position: relative;
+
+        width: 100%;
+
+        height: 600px;
+
+        min-height: 0;
+
+        margin-top: 12px;
+
+        display: block;
+
+    }
+
+
+    /* =========================
+       GLOW
+    ========================== */
+
+    .sahar-glow {
+
+        width: 290px;
+
+        height: 290px;
+
+        top: 185px;
+
+        left: 50%;
+
+        transform: translate(-50%, -50%);
+
+        filter: blur(20px);
+
+    }
+
+
+    /* =========================
+       ORBITS
+    ========================== */
+
+    .sahar-orbit {
+
+        top: 185px;
+
+        left: 50%;
+
+        transform: translate(-50%, -50%);
+
+    }
+
+    .orbit-1 {
+        width: 315px;
+        height: 315px;
+    }
+
+    .orbit-2 {
+        width: 260px;
+        height: 260px;
+    }
+
+    .orbit-3 {
+        width: 205px;
+        height: 205px;
+    }
+
+
+    /* =========================
+       GIRL
+    ========================== */
+
+    .sahar-person {
+
+        position: absolute;
+
+        z-index: 5;
+
+        left: 50%;
+
+        top: 0;
+
+        bottom: auto;
+
+        transform: translateX(-50%);
+
+        width: 315px;
+
+        height: 430px;
+
+        margin: 0;
+
+        display: flex;
+
+        align-items: flex-end;
+
+        justify-content: center;
+
+    }
+
+
+    .sahar-person img {
+
+        width: 100%;
+
+        height: 100%;
+
+        object-fit: contain;
+
+        object-position: center bottom;
+
+        display: block;
+
+
+        /* محو شدن پایین عکس */
+
+        -webkit-mask-image:
+            linear-gradient(
+                to bottom,
+                #000 0%,
+                #000 72%,
+                rgba(0,0,0,.95) 82%,
+                rgba(0,0,0,.55) 91%,
+                transparent 100%
+            );
+
+        mask-image:
+            linear-gradient(
+                to bottom,
+                #000 0%,
+                #000 72%,
+                rgba(0,0,0,.95) 82%,
+                rgba(0,0,0,.55) 91%,
+                transparent 100%
+            );
+
+    }
+
+
+    /* =========================
+       DESIGN CARD - TOP RIGHT
+    ========================== */
+
+    .sahar-design-card {
+
+        z-index: 12;
+
+        top: 30px;
+
+        right: 2px;
+
+        width: 112px;
+
+        min-height: 132px;
+
+        padding: 13px;
+
+        border-radius: 15px;
+
+    }
+
+    .sahar-design-card .sahar-card-icon {
+
+        width: 30px;
+
+        height: 30px;
+
+        margin-bottom: 7px;
+
+        font-size: 11px;
+
+    }
+
+    .sahar-design-card > span {
+        font-size: 9px;
+    }
+
+    .sahar-design-card strong {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .sahar-design-card > b {
+        left: 12px;
+        bottom: 10px;
+        font-size: 13px;
+    }
+
+
+    /* =========================
+       EXPERIENCE CARD
+       پایین چپ
+    ========================== */
+
+    .sahar-experience-card {
+
+        z-index: 12;
+
+        left: 3px;right: auto;
+
+        top: 385px;
+
+        bottom: auto;
+
+        width: 125px;
+
+        min-height: 142px;
+
+        padding: 14px;
+
+        border-radius: 16px;
+
+    }
+
+    .sahar-experience-card .sahar-card-icon {
+
+        width: 31px;
+
+        height: 31px;
+
+        margin-bottom: 7px;
+
+    }
+
+    .sahar-experience-card > span {
+        font-size: 9px;
+    }
+
+    .sahar-number {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .sahar-experience-card small {
+
+        font-size: 8px;
+
+        line-height: 1.8;
+
+    }
+
+
+    /* =========================
+       SKILLS CARD
+       پایین راست
+    ========================== */
+
+    .sahar-skills-card {
+
+        z-index: 12;
+
+        right: 3px;
+
+        left: auto;
+
+        top: 365px;
+
+        bottom: auto;
+
+        transform: none;
+
+        width: 125px;
+
+        min-height: 12px;
+
+        padding: 14px;
+
+        border-radius: 16px;
+
+    }
+
+    .sahar-skills-card h3 {
+
+        font-size: 13px;
+
+        margin: 0 0 9px;
+
+    }
+
+    .sahar-skills-card li {
+
+        font-size: 8px;
+
+        line-height: 1.8;
+
+        margin-bottom: 6px;
+
+        padding-right: 11px;
+
+    }
+
+    .sahar-skills-card li::before {
+
+        top: 8px;
+
+        width: 4px;
+
+        height: 4px;
+
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .sahar-hero-text h1 {
+
+        font-size: 24px;
+
+    }
+
+
+    .sahar-person {
+
+        width: 275px;
+
+        height: 375px;
+
+    }
+
+
+    .sahar-hero-visual {
+
+        min-height: 710px;
+
+    }
+
+
+    .sahar-design-card {
+
+        width: 105px;
+
+        min-height: 125px;
+
+    }
+
+
+    .sahar-experience-card {
+
+        width: 105px;
+
+        min-height: 125px;
+
+    }
+
+
+    .sahar-skills-card {
+
+        width: 190px;
+
+    }
+
+}

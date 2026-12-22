@@ -1,0 +1,991 @@
+/* =====================================================
+   SAHAR ABOUT SECTION
+===================================================== */
+
+.sahar-about {
+
+    direction: rtl;
+
+    position: relative;
+
+    width: 100%;
+
+    padding: 110px 0;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 75% 45%,
+            rgba(214, 70, 206, .10),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 10% 80%,
+            rgba(158, 54, 187, .07),
+            transparent 30%
+        ),
+        #0b0615;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.sahar-about-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 60px;
+    box-sizing: border-box;
+}
+
+.mani{
+    font-size: 25px !important;
+}
+/* =====================================================
+   HEADING
+===================================================== */
+
+.sahar-about-heading {
+
+    text-align: center;
+
+    margin-bottom: 70px;
+
+}
+
+
+.sahar-about-label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #e967d0;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    direction: ltr;
+
+}
+
+
+.sahar-about-heading h2 {
+
+    margin: 0;
+
+    padding: 0;
+
+    color: #fff;
+
+    font-size: 42px;
+
+    font-weight: 800;
+
+    line-height: 1.5;
+
+}
+
+
+.sahar-about-heading h2 span {
+
+    color: #e96bd0;
+
+}
+
+
+.sahar-heading-line {
+
+    width: 45px;
+
+    height: 2px;
+
+    margin: 15px auto 0;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #ed69d1,
+            transparent
+        );
+
+    box-shadow:
+        0 0 12px
+        rgba(237,105,209,.5);
+
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.sahar-about-content {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(390px, .9fr)
+        minmax(450px, 1.1fr);
+
+    align-items: center;
+
+    gap: 100px;
+
+}
+
+
+/* =====================================================
+   IMAGE AREA
+===================================================== */
+
+.sahar-about-image-area {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 500px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+/* =====================================================
+   GLOW
+===================================================== */
+
+.sahar-about-glow {
+
+    position: absolute;
+
+    width: 330px;
+
+    height: 330px;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(225,75,213,.28),
+            rgba(164,45,181,.10) 45%,
+            transparent 72%
+        );
+
+    filter: blur(25px);
+
+}
+
+
+/* =====================================================
+   ORBIT
+===================================================== */
+
+.sahar-about-orbit {
+
+    position: absolute;
+
+    width: 410px;
+
+    height: 410px;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(-18deg);
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(232,100,215,.18);
+
+}
+
+
+.sahar-about-orbit::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 290px;
+
+    height: 290px;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(232,100,215,.09);
+
+}
+
+
+/* =====================================================
+   IMAGE
+===================================================== */
+
+.sahar-about-image {
+
+    position: relative;
+
+    z-index: 5;
+
+    width: 340px;
+
+    height: 480px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: center;
+
+}
+
+
+.sahar-about-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: contain;
+
+    object-position: center bottom;filter:
+        drop-shadow(
+            0 1px 15px
+            rgba(205,55,196,.25)
+        );
+
+}
+
+
+/* =====================================================
+   IMAGE BADGE
+===================================================== */
+
+.sahar-image-badge {
+
+    position: absolute;
+
+    z-index: 8;
+
+    right: 5px;
+
+    bottom: 55px;
+
+    width: 125px;
+
+    padding: 14px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    border-radius: 14px;
+
+    background:
+        rgba(48,24,65,.72);
+
+    border:
+        1px solid
+        rgba(236,102,216,.28);
+
+    backdrop-filter: blur(12px);
+
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 15px 35px
+        rgba(0,0,0,.25);
+
+}
+
+
+.sahar-image-badge span {
+
+    color: #ef70d4;
+
+    font-size: 17px;
+
+    text-shadow:
+        0 0 10px
+        rgba(239,112,212,.7);
+
+}
+
+
+.sahar-image-badge strong {
+
+    color: #f8edf8;
+
+    font-size: 9px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =====================================================
+   TEXT
+===================================================== */
+
+.sahar-about-text {
+
+    max-width: 580px;
+
+}
+
+
+.sahar-about-small-title {
+
+    display: block;
+
+    margin-bottom: 13px;
+
+    color: #e66bce;
+
+    font-size: 15px !important;
+
+    font-weight: 700;
+
+}
+
+
+.sahar-about-text h3 {
+
+    margin: 0 0 22px;
+
+    color: #fff;
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+    line-height: 1.65;
+
+}
+
+
+.sahar-about-text h3 span {
+
+    color: #e968d0;
+
+}
+
+
+.sahar-about-text p {
+
+    margin: 0 0 15px;
+
+    color: rgba(242,226,245,.59);
+
+    font-size: 13px;
+
+    line-height: 2.25;
+
+}
+
+
+/* =====================================================
+   STATS
+===================================================== */
+
+.sahar-about-stats {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+
+    margin-top: 32px;
+
+}
+
+
+.sahar-stat {
+
+    min-height: 95px;
+
+    padding: 15px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    background:
+        rgba(255,255,255,.025);
+
+    border:
+        1px solid
+        rgba(230,100,214,.13);
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        background .3s ease;
+
+}
+
+
+.sahar-stat:hover {
+
+    transform: translateY(-4px);
+
+    border-color:
+        rgba(230,100,214,.32);
+
+    background:
+        rgba(224,88,205,.055);
+
+}
+
+
+.sahar-stat strong {
+
+    color: #ed6cd1;
+
+    font-size: 23px;
+
+    line-height: 1.5;
+
+}
+
+
+.sahar-stat span {
+
+    margin-top: 3px;
+
+    color: rgba(240,226,243,.50);
+
+    font-size: 9px;
+
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.sahar-about-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    height: 48px;
+
+    margin-top: 28px;
+
+    padding: 0 19px;
+
+    box-sizing: border-box;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    color: #260b25 !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff9ae8,
+            #dd5bc5
+        );
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 10px 28px
+        rgba(221,91,197,.18);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+
+}
+
+
+.sahar-about-button:hover {
+
+    color: #260b25 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px
+        rgba(221,91,197,.30);
+
+}
+
+
+.sahar-about-button span {
+
+    font-size: 16px;
+
+}
+
+
+/* =====================================================
+   QUOTE
+===================================================== */
+
+.sahar-about-quote {
+
+    width: min(900px, 100%);
+
+    margin: 80px auto 0;
+
+    padding: 25px 30px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    text-align: center;
+
+    border-top:
+        1px solid
+        rgba(234,103,210,.10);border-bottom:
+        1px solid
+        rgba(234,103,210,.10);
+
+}
+
+
+.sahar-about-quote span {
+
+    color: #e967d0;
+
+    font-size: 28px;
+
+    line-height: 1;
+
+}
+
+
+.sahar-about-quote p {
+
+    margin: 0;
+
+    color: rgba(245,232,247,.58);
+
+    font-size: 12px;
+
+    line-height: 2;
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .sahar-about-content {
+
+        grid-template-columns:
+            minmax(330px, .9fr)
+            minmax(390px, 1.1fr);
+
+        gap: 45px;
+
+    }
+
+
+    .sahar-about-image-area {
+
+        height: 450px;
+
+    }
+
+
+    .sahar-about-image {
+
+        width: 310px;
+
+        height: 410px;
+
+    }
+
+
+    .sahar-about-orbit {
+
+        width: 370px;
+
+        height: 370px;
+
+    }
+
+
+    .sahar-about-text h3 {
+
+        font-size: 29px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 750px) {
+
+    .sahar-about {
+
+        padding: 75px 0;
+
+    }
+
+
+    .sahar-about-container {
+
+        width: calc(100% - 30px);
+
+    }
+
+
+    .sahar-about-heading {
+
+        margin-bottom: 35px;
+
+    }
+
+
+    .sahar-about-heading h2 {
+
+        font-size: 31px;
+
+    }
+
+
+    .sahar-about-content {
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 25px;
+
+    }
+
+
+    /* تصویر */
+
+    .sahar-about-image-area {
+
+        width: 100%;
+
+        height: 390px;
+
+        order: 1;
+
+    }
+
+
+    .sahar-about-glow {
+
+        width: 260px;
+
+        height: 260px;
+
+    }
+
+
+    .sahar-about-orbit {
+
+        width: 310px;
+
+        height: 310px;
+
+    }
+
+
+    .sahar-about-orbit::before {
+
+        width: 220px;
+
+        height: 220px;
+
+    }
+
+
+    .sahar-about-image {
+
+        width: 280px;
+
+        height: 370px;
+
+    }
+
+
+    .sahar-image-badge {
+
+        right: 3px;
+
+        bottom: 35px;
+
+        width: 110px;
+
+        padding: 11px;
+
+    }
+
+
+    /* متن */
+
+    .sahar-about-text {
+
+        width: 100%;
+
+        max-width: none;
+
+        text-align: center;
+
+        order: 2;
+
+    }
+
+
+    .sahar-about-small-title {
+
+        font-size: 10px;
+
+    }
+
+
+    .sahar-about-text h3 {
+
+        font-size: 25px;
+
+        line-height: 1.7;
+
+        margin-bottom: 15px;
+
+    }
+
+
+    .sahar-about-text p {
+
+        font-size: 10px;
+
+        line-height: 2.2;
+
+    }
+
+
+    /* آمار */
+
+    .sahar-about-stats {
+
+        gap: 7px;
+
+        margin-top: 25px;
+
+    }
+
+
+    .sahar-stat {
+
+        min-height: 78px;
+
+        padding: 10px 5px;
+
+    }
+
+
+    .sahar-stat strong {
+
+        font-size: 18px;
+
+    }
+
+
+    .sahar-stat span {
+
+        font-size: 8px;
+
+    }
+
+
+    .sahar-about-button {
+
+        height: 45px;
+
+        margin-top: 23px;
+
+        font-size: 10px;
+
+    }
+
+
+    /* جمله */
+
+    .sahar-about-quote {
+
+        margin-top: 50px;
+
+        padding: 20px 10px;
+
+    }
+
+
+    .sahar-about-quote p {
+
+        font-size: 9px;
+
+    }
+
+
+    .sahar-about-quote span {
+
+        font-size: 22px;
+
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .sahar-about {
+
+        padding: 60px 0;
+
+    }
+
+
+    .sahar-about-heading h2 {
+
+        font-size: 27px;
+
+    }
+
+
+    .sahar-about-image-area {
+
+        height: 350px;
+
+    }
+
+
+    .sahar-about-image {
+
+        width: 250px;
+
+        height: 330px;
+
+    }
+
+
+    .sahar-about-orbit {
+
+        width: 275px;
+
+        height: 275px;
+
+    }
+
+
+    .sahar-about-glow {
+
+        width: 230px;
+
+        height: 230px;
+
+    }
+
+
+    .sahar-image-badge {
+
+        width: 100px;
+
+        bottom: 28px;
+
+    }
+
+
+    .sahar-about-text h3 {
+
+        font-size: 22px;
+
+    }
+
+}

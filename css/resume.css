@@ -1,0 +1,1142 @@
+/*
+=============================================================
+ SAHAR CREATIVE RESUME — CLEAN / EDITABLE CSS
+=============================================================
+
+این فایل بر اساس CSS اصلی رزومه ساخته شده است.
+
+راهنمای سریع:
+1) برای تغییر رنگ‌ها فقط بخش «تنظیمات قابل تغییر» را تغییر بده.
+2) برای تغییر اندازه کلی محتوا، max-width و padding کانتینر را تغییر بده.
+3) برای تغییر اندازه عنوان اصلی، .resume-hero-content h1 را تغییر بده.
+4) تنظیمات موبایل در انتهای فایل قرار دارد.
+5) تمام کلاس‌ها با .sahar-resume محدود شده‌اند تا با Elementor و
+   سایر بخش‌های سایت تداخل کمتری داشته باشند.
+*/
+
+/* ============================================================
+   🎨 تنظیمات قابل تغییر
+   ============================================================ */
+
+:root {
+    --resume-primary: #e968d0;          /* رنگ اصلی صورتی */
+    --resume-primary-light: #ed79d7;    /* صورتی روشن */
+    --resume-purple: #a64fbb;           /* بنفش مکمل */
+    --resume-bg: #090511;               /* پس‌زمینه اصلی */
+    --resume-card: #13091b;             /* پس‌زمینه کارت */
+    --resume-white: #ffffff;            /* سفید */
+    --resume-text-muted: rgba(240,224,244,.48);
+    --resume-text-soft: rgba(255,255,255,.68);
+
+    --resume-max-width: 1440px;         /* حداکثر عرض محتوا */
+    --resume-radius: 22px;              /* گردی عمومی کارت‌ها */
+    --resume-transition: .3s ease;      /* سرعت انیمیشن */
+}
+
+/* ============================================================
+   ⚙️ تنظیمات عمومی
+   ============================================================ */
+
+.sahar-resume {
+    direction: rtl;                     /* راست‌چین برای فارسی */
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;                   /* جلوگیری از اسکرول افقی */
+    background:
+        radial-gradient(
+            circle at 8% 12%,
+            rgba(232,103,210,.10),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 92% 45%,
+            rgba(139,73,190,.10),
+            transparent 28%
+        ),
+        var(--resume-bg);
+    color: var(--resume-white);
+    font-size: 16px;                    /* مقدار پایه؛ نه 40px */
+    line-height: 1.8;
+}
+
+.sahar-resume *,
+.sahar-resume *::before,
+.sahar-resume *::after {
+    box-sizing: border-box;
+}
+
+.sahar-resume h1,
+.sahar-resume h2,
+.sahar-resume h3,
+.sahar-resume h4,
+.sahar-resume p {
+    margin-top: 0;
+}
+
+.sahar-resume img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ============================================================
+   📦 کانتینر اصلی
+   ============================================================ */
+
+.sahar-resume-wrap {
+    width: 100%;
+    max-width: var(--resume-max-width);
+    margin: 0 auto;
+    padding: 90px 70px 100px;
+}
+.sha{
+    font-size: 20px !important;
+}
+/* ============================================================
+   🏷️ متن کوچک بالای تیترها
+   ============================================================ */
+
+.resume-kicker {
+    display: inline-block;
+    color: var(--resume-primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.5;
+    direction: ltr;
+}
+
+/* ============================================================
+   👤 HERO / بخش معرفی
+   ============================================================ */
+
+.resume-hero {
+    min-height: 560px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    align-items: center;
+    gap: 100px;
+    padding: 65px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 35px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(50,25,67,.82),
+            rgba(15,7,24,.90)
+        );
+    border: 1px solid rgba(232,103,210,.16);
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.035),
+        0 35px 90px rgba(0,0,0,.30);
+}
+
+.resume-hero::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    top: -320px;
+    right: -180px;
+    border-radius: 50%;
+    background:
+        radial-gradient(
+            circle,
+            rgba(232,103,210,.13),
+            transparent 68%
+        );
+    pointer-events: none;
+}
+
+.resume-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.resume-hero-content h1 {
+    margin: 16px 0 3px;
+    font-size: 68px;
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+.resume-hero-content h1 span {
+    color: var(--resume-primary);
+}
+
+.resume-hero-content h2 {
+    margin-bottom: 20px;
+    color: rgba(255,255,255,.78);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+.resume-hero-content > p {
+    max-width: 610px;
+    color: rgba(243,226,246,.62);
+    font-size: 14px;
+    line-height: 2.3;
+}
+
+.resume-hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+/* ============================================================
+   🔘 دکمه‌های HERO
+   ============================================================ */
+
+.resume-btn {
+    min-height: 45px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 21px;
+    border-radius: 13px;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    transition: var(--resume-transition);
+}
+
+.resume-btn.primary {
+    color: #170b19;
+    background: var(--resume-primary);
+    box-shadow: 0 10px 30px rgba(232,103,210,.15);
+}
+
+.resume-btn.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(232,103,210,.25);
+}
+
+.resume-btn.secondary {
+    color: rgba(255,255,255,.68);
+    background: rgba(255,255,255,.035);
+    border: 1px solid rgba(232,103,210,.15);
+}
+
+.resume-btn.secondary:hover {
+    color: #fff;
+    border-color: rgba(232,103,210,.35);
+}
+
+/* ============================================================
+   🪪 کارت کنار HERO
+   ============================================================ */
+
+.resume-hero-card {
+    position: relative;
+    z-index: 2;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 45px;
+    border-radius: 30px;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(91,42,104,.40),
+            rgba(20,9,29,.75)
+        );
+    border: 1px solid rgba(232,103,210,.20);
+    box-shadow: 0 25px 60px rgba(0,0,0,.25);
+}
+
+.resume-card-glow {
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    right: -90px;
+    top: -70px;
+    border-radius: 50%;
+    background:
+        radial-gradient(
+            circle,
+            rgba(232,103,210,.18),
+            transparent 70%
+        );
+    pointer-events: none;
+}
+
+.resume-card-label {
+    position: relative;
+    color: rgba(235,103,214,.65);
+    font-size: 11px;
+    letter-spacing: 3px;
+    line-height: 1.5;
+    direction: ltr;
+}
+
+.resume-hero-card strong {
+    position: relative;
+    margin-top: 10px;
+    color: var(--resume-primary-light);
+    font-size: 86px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.resume-hero-card p {
+    position: relative;
+    margin: 10px 0 25px;
+    color: rgba(255,255,255,.72);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.resume-card-line {
+    position: relative;
+    width: 60px;
+    height: 2px;
+    margin-bottom: 16px;
+    background: var(--resume-primary);
+}
+
+.resume-hero-card > span:last-child {
+    position: relative;
+    color: rgba(255,255,255,.38);
+    font-size: 11px;
+    line-height: 1.6;
+    direction: ltr;
+}
+
+/* ============================================================
+   📊 OVERVIEW / کارت‌های خلاصه
+   ============================================================ */
+
+.resume-overview {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 35px 0 130px;
+}
+
+.resume-overview-item {
+    min-height: 170px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,.025);
+    border: 1px solid rgba(232,103,210,.10);
+    transition: var(--resume-transition);
+}
+
+.resume-overview-item:hover {
+    transform: translateY(-5px);
+    border-color: rgba(232,103,210,.25);
+    background: rgba(232,103,210,.035);
+}
+
+.resume-overview-item > span {
+    display: block;
+    margin-bottom: 25px;
+    color: rgba(232,103,210,.65);
+    font-size: 11px;
+    direction: ltr;
+}
+
+.resume-overview-item strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.resume-overview-item p {
+    margin: 0;
+    color: rgba(240,224,244,.55);
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* ============================================================
+   🏷️ عنوان بخش‌ها
+   ============================================================ */
+
+.resume-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 55px;
+}
+.herfe{
+    font-size: 20px !important;
+}
+.resume-section-heading h2 {
+    margin: 9px 0 0;
+    color: #fff;
+    font-size: 39px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.resume-section-heading h2 span {
+    color: var(--resume-primary);
+}
+
+.resume-section-heading > p {
+    max-width: 350px;
+    margin: 0;
+    color: rgba(240,224,244,.52);
+    font-size: 12px;
+    line-height: 2.2;
+}
+
+/* ============================================================
+   📅 TIMELINE / سوابق
+   ============================================================ */
+
+.resume-timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto 140px;
+}
+.man{
+    font-size: 30px !important;
+}
+.resume-timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 27px;
+    width: 1px;
+    background:
+        linear-gradient(
+            to bottom,
+            transparent,
+            rgba(232,103,210,.35) 8%,
+            rgba(232,103,210,.35) 92%,
+            transparent
+        );
+}
+
+.resume-timeline-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 55px minmax(0,1fr);
+    gap: 28px;
+    margin-bottom: 25px;
+}
+
+.resume-timeline-number {
+    position: relative;
+    z-index: 2;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: var(--resume-primary-light);
+    background: #13091b;
+    border: 1px solid rgba(232,103,210,.35);
+    box-shadow:
+        0 0 0 8px rgba(232,103,210,.025),
+        0 0 30px rgba(232,103,210,.08);
+    font-size: 11px;
+    font-weight: 700;
+    direction: ltr;
+}
+
+.resume-timeline-content {
+    padding: 30px 35px;
+    border-radius: 22px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(48,24,66,.68),
+            rgba(18,8,28,.76)
+        );
+    border: 1px solid rgba(232,103,210,.11);
+    transition: .35s ease;
+}
+
+.resume-timeline-content:hover {
+    transform: translateX(-5px);
+    border-color: rgba(232,103,210,.30);
+    box-shadow: 0 20px 50px rgba(0,0,0,.18);
+}
+
+.resume-timeline-meta {
+    margin-bottom: 7px;
+    color: var(--resume-primary);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.resume-timeline-meta span {
+    margin-right: 10px;
+    padding: 4px 9px;
+    border-radius: 20px;
+    color: rgba(255,255,255,.55);
+    background: rgba(255,255,255,.035);
+}
+
+.resume-timeline-content h3 {
+    margin: 0;
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.resume-timeline-content h4 {
+    margin: 4px 0 12px;
+    color: rgba(255,255,255,.55);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.resume-timeline-content p {
+    max-width: 720px;
+    margin-bottom: 17px;
+    color: rgba(240,224,244,.55);
+    font-size: 12px;
+    line-height: 2.2;
+}
+
+/* ============================================================
+   🏷️ برچسب‌های سوابق
+   ============================================================ */
+
+.resume-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.resume-tags span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 25px;
+    width: 95px;
+    padding: 0 11px;
+    border-radius: 10px;
+    color: rgba(244,225,244,.60);
+    background: rgba(255,255,255,.035);
+    border: 1px solid rgba(232,103,210,.10);
+    font-size: 10px;
+    line-height: 1.5;
+    direction: ltr;
+}
+
+/* ============================================================
+   💡 SKILLS / مهارت‌ها
+   ============================================================ */
+
+.resume-skills {
+    margin-bottom: 130px;
+}
+
+.resume-skill-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.resume-skill-card {
+    min-height: 225px;
+    padding: 28px;
+    border-radius: 22px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(46,22,62,.68),
+            rgba(17,8,27,.75)
+        );
+    border: 1px solid rgba(232,103,210,.10);
+    transition: var(--resume-transition);
+}
+
+.resume-skill-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(232,103,210,.30);
+}
+
+.skill-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    color: var(--resume-primary-light);
+    background: rgba(232,103,210,.08);
+    border: 1px solid rgba(232,103,210,.15);
+    font-size: 18px;
+}
+
+.resume-skill-card h3 {
+    margin-bottom: 10px;
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.resume-skill-card p {
+    margin: 0;
+    color: rgba(240,224,244,.52);
+    font-size: 11px;
+    line-height: 2.1;
+}
+
+/* ============================================================
+   🛠️ TOOLS / نرم‌افزارها
+   ============================================================ */
+
+.resume-tools {
+    margin-bottom: 130px;
+}
+
+.resume-tools-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 25px;
+    max-width: 1000px;
+}
+
+.resume-tool {
+    padding: 22px 25px;
+    border-radius: 18px;
+    background: rgba(255,255,255,.025);
+    border: 1px solid rgba(232,103,210,.09);
+}
+
+.tool-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 13px;
+}
+
+.tool-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.tool-icon {
+    width: 33px;
+    height: 33px;
+    flex: 0 0 33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    color: var(--resume-primary-light);
+    background: rgba(232,103,210,.09);
+    border: 1px solid rgba(232,103,210,.14);
+    font-size: 10px;
+    font-weight: 700;
+    direction: ltr;
+}
+
+.tool-info strong {
+    color: rgba(255,255,255,.80);
+    font-size: 12px;
+    line-height: 1.5;
+    direction: ltr;
+}
+
+.tool-top > b {
+    color: var(--resume-primary);
+    font-size: 11px;
+    direction: ltr;
+}
+
+.tool-bar {
+    width: 100%;
+    height: 4px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: rgba(255,255,255,.06);
+}
+
+.tool-bar span {
+    display: block;
+    height: 100%;
+    width: var(--tool-level, 70%);
+    border-radius: 10px;
+    background:
+        linear-gradient(
+            90deg,
+            var(--resume-purple),
+            var(--resume-primary)
+        );
+}
+
+/* ============================================================
+   🤝 COLLABORATION / همکاری
+   ============================================================ */
+
+.resume-collaboration {
+    margin-bottom: 130px;
+}
+
+.resume-collaboration-box {
+    position: relative;
+    padding: 65px;
+    overflow: hidden;
+    border-radius: 30px;
+    background:
+        radial-gradient(
+            circle at 90% 30%,
+            rgba(232,103,210,.13),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(48,24,66,.72),
+            rgba(17,8,27,.82)
+        );
+    border: 1px solid rgba(232,103,210,.13);
+}
+
+.resume-collaboration-box h2 {
+    margin: 14px 0 15px;
+    color: #fff;
+    font-size: 42px;
+    line-height: 1.6;
+}
+
+.resume-collaboration-box h2 span {
+    color: var(--resume-primary);
+}
+
+.resume-collaboration-box > p {
+    max-width: 680px;
+    color: rgba(240,224,244,.52);
+    font-size: 12px;
+    line-height: 2.3;
+}
+
+.resume-collab-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 30px;
+}
+
+.resume-collab-items span {
+    min-width: 110px;
+    padding: 9px 15px;
+    border-radius: 30px;
+    color: rgba(255,255,255,.60);
+    background: rgba(255,255,255,.035);
+    border: 1px solid rgba(232,103,210,.12);
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* ============================================================
+   📩 FINAL CTA / تماس
+   ============================================================ */
+
+.resume-contact {
+    position: relative;
+    padding: 100px 30px;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 35px;
+    background:
+        radial-gradient(
+            circle,
+            rgba(232,103,210,.13),
+            transparent 55%
+        );
+    border: 1px solid rgba(232,103,210,.10);
+}
+
+.resume-contact h2 {
+    margin: 13px 0;
+    color: #fff;
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.resume-contact h2 span {
+    color: var(--resume-primary);
+}
+
+.resume-contact p {
+    margin-bottom: 30px;
+    color: rgba(240,224,244,.52);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.resume-final-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    min-width: 160px;
+    min-height: 48px;
+    margin-top: 30px;
+    padding: 0 20px;
+    border-radius: 14px;
+    color: #170b19 !important;
+    background: var(--resume-primary);
+    text-decoration: none !important;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    box-shadow: 0 15px 40px rgba(232,103,210,.15);
+    transition: var(--resume-transition);
+}
+.tarh{
+    font-size: 20px !important;
+}
+.resume-final-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(232,103,210,.25);
+}
+
+.resume-final-btn span {
+    font-size: 15px;
+    direction: ltr;
+}
+
+/* ============================================================
+   💻 TABLET
+   ============================================================ */
+
+@media (max-width: 1000px) {
+
+    .sahar-resume-wrap {
+        padding-left: 35px;
+        padding-right: 35px;
+    }
+
+    .resume-hero {
+        grid-template-columns: minmax(0,1fr) 280px;
+        gap: 45px;
+        padding: 45px;
+    }
+
+    .resume-hero-content h1 {
+        font-size: 54px;
+    }
+
+    .resume-overview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resume-skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resume-collaboration-box {
+        padding: 45px;
+    }
+
+    .resume-contact h2 {
+        font-size: 44px;
+    }
+}
+
+/* ============================================================
+   📱 MOBILE
+   ============================================================ */
+
+@media (max-width: 700px) {
+
+    .sahar-resume-wrap {
+        width: calc(100% - 24px);
+        padding: 45px 0 60px;
+    }
+
+    .resume-hero {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 35px;
+        min-height: auto;
+        padding: 35px 22px;
+        border-radius: 25px;
+    }
+
+    .resume-hero-content {
+        text-align: right;
+    }
+
+    .resume-hero-content h1 {
+        margin-top: 13px;
+        font-size: 42px;
+        letter-spacing: -1px;
+        line-height: 1.35;
+    }
+
+    .resume-hero-content h2 {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .resume-hero-content > p {
+        font-size: 11px;
+        line-height: 2.2;
+    }
+
+    .resume-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 25px;
+    }
+
+    .resume-btn {
+        width: 100%;
+        min-height: 48px;
+        font-size: 13px;
+    }
+
+    .resume-hero-card {
+        min-height: 250px;
+        padding: 30px;
+        border-radius: 22px;
+    }
+
+    .resume-hero-card strong {
+        font-size: 70px;
+    }
+
+    /* ---------- overview ---------- */
+
+    .resume-overview {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        margin: 20px 0 80px;
+    }
+
+    .resume-overview-item {
+        min-height: 145px;
+        padding: 17px;
+    }
+
+    .resume-overview-item > span {
+        margin-bottom: 17px;
+        font-size: 9px;
+    }
+
+    .resume-overview-item strong {
+        font-size: 12px;
+    }
+
+    .resume-overview-item p {
+        font-size: 9px;
+        line-height: 2;
+    }
+
+    /* ---------- section heading ---------- */
+
+    .resume-section-heading {
+        display: block;
+        margin-bottom: 35px;
+    }
+
+    .resume-section-heading h2 {
+        font-size: 28px;
+        margin-top: 8px;
+    }
+
+    .resume-section-heading > p {
+        margin-top: 12px;
+        font-size: 9px;
+    }
+
+    /* ---------- timeline ---------- */
+
+    .resume-timeline {
+        padding-right: 4px;
+        margin-bottom: 80px;
+    }
+
+    .resume-timeline::before {
+        right: 17px;
+    }
+
+    .resume-timeline-item {
+        grid-template-columns: 36px minmax(0,1fr);
+        gap: 13px;
+        margin-bottom: 13px;
+    }
+
+    .resume-timeline-number {
+        width: 36px;
+        height: 36px;
+        font-size: 8px;
+    }
+
+    .resume-timeline-content {
+        padding: 18px;
+        border-radius: 17px;
+    }
+
+    .resume-timeline-meta {
+        font-size: 8px;
+    }
+
+    .resume-timeline-content h3 {
+        font-size: 15px;
+    }
+
+    .resume-timeline-content h4 {
+        font-size: 9px;
+    }
+
+    .resume-timeline-content p {
+        font-size: 9px;
+        line-height: 2.1;
+    }
+
+    .resume-tags span {
+        min-height: 22px;
+        padding: 0 8px;
+        font-size: 8px;
+    }
+
+    /* ---------- skills ---------- */
+
+    .resume-skills {
+        margin-bottom: 80px;
+    }
+
+    .resume-skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
+    }
+
+    .resume-skill-card {
+        min-height: 175px;
+        padding: 18px;
+        border-radius: 17px;
+    }
+
+    .skill-icon {
+        width: 38px;
+        height: 38px;
+        margin-bottom: 20px;
+        border-radius: 11px;
+        font-size: 14px;
+    }
+
+    .resume-skill-card h3 {
+        font-size: 12px;
+    }
+
+    .resume-skill-card p {
+        font-size: 8px;
+        line-height: 2;
+    }
+
+    /* ---------- tools ---------- */
+
+    .resume-tools {
+        margin-bottom: 80px;
+    }
+
+    .resume-tools-list {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .resume-tool {
+        padding: 16px;
+        border-radius: 15px;
+    }
+
+    .tool-info strong {
+        font-size: 10px;
+    }
+
+    /* ---------- collaboration ---------- */
+
+    .resume-collaboration {
+        margin-bottom: 80px;
+    }
+
+    .resume-collaboration-box {
+        padding: 35px 22px;
+        border-radius: 25px;
+    }
+
+    .resume-collaboration-box h2 {
+        font-size: 30px;
+        line-height: 1.6;
+    }
+
+    .resume-collaboration-box > p {
+        font-size: 10px;
+        line-height: 2.2;
+    }
+
+    .resume-collab-items span {
+        min-width: 90px;
+        font-size: 9px;
+    }
+
+    /* ---------- contact ---------- */
+
+    .resume-contact {
+        padding: 70px 20px;
+        border-radius: 25px;
+    }
+
+    .resume-contact h2 {
+        font-size: 32px;
+    }
+
+    .resume-contact p {
+        font-size: 10px;
+    }
+
+    .resume-final-btn {
+        width: 100%;
+        max-width: 260px;
+        font-size: 12px;
+    }
+}
+
+/* ============================================================
+   📱 گوشی‌های خیلی کوچک
+   ============================================================ */
+
+@media (max-width: 400px) {
+
+    .resume-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .resume-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .resume-contact h2 {
+        font-size: 28px;
+    }
+}

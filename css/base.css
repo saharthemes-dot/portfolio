@@ -1,0 +1,8 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#080611;color:#f4eaf8;font-family:"Vazirmatn",Tahoma,"Segoe UI",Arial,sans-serif;direction:rtl;-webkit-text-size-adjust:100%}
+img{max-width:100%}
+a{-webkit-tap-highlight-color:transparent}
+main{overflow-x:hidden}
+button{font-family:inherit}
+main{padding-top:54px}

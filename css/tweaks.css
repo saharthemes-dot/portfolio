@@ -1,0 +1,61 @@
+/* ===== تنظیمات ظاهری اضافه (آخرین فایل CSS؛ بقیه فایل‌ها دست‌نخورده‌اند) ===== */
+
+/* ---------- کاراکتر هیرو: بالاتر، وسط دایره نور، با محو شدن پایین ---------- */
+.sahar-hero-visual { --pw: 540px; }
+.sahar-person {
+  top: calc(48% - var(--pw) * 0.37 + 8px);
+  bottom: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  width: var(--pw);
+  height: auto;
+  margin: 0;
+  display: block;
+}
+.sahar-person img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 60%, rgba(0,0,0,.62) 78%, rgba(0,0,0,.2) 90%, transparent 99%);
+          mask-image: linear-gradient(to bottom, #000 0%, #000 60%, rgba(0,0,0,.62) 78%, rgba(0,0,0,.2) 90%, transparent 99%);
+}
+@media (max-width: 1100px) { .sahar-hero-visual { --pw: 450px; } }
+@media (max-width: 850px)  { .sahar-hero-visual { --pw: 450px; } }
+@media (max-width: 600px) {
+  .sahar-hero-visual { --pw: 340px; }
+  .sahar-person { top: calc(185px - var(--pw) * 0.37 + 6px); }
+}
+@media (max-width: 380px) { .sahar-hero-visual { --pw: 290px; } }
+
+/* ---------- کاراکتر «درباره من»: سر بریده نشه، پایین محو بشه ---------- */
+.sahar-about-image { overflow: visible; align-items: flex-end; }
+.sahar-about-image img {
+  height: 94%;
+  width: auto;
+  max-width: 100%;
+  filter: drop-shadow(0 0 8px rgba(205,55,196,.22));
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, rgba(0,0,0,.6) 80%, rgba(0,0,0,.18) 92%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, #000 62%, rgba(0,0,0,.6) 80%, rgba(0,0,0,.18) 92%, transparent 100%);
+}
+
+/* ---------- ستاره‌های پس‌زمینه ---------- */
+.sahar-hero, .sahar-process, .sahar-about, .sahar-knowledge, .works,
+.sahar-career, .sahar-resume, .sahar-contact, .sahar-footer { position: relative; isolation: isolate; }
+.sparkles { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.sparkles i {
+  position: absolute; font-style: normal; line-height: 1; color: #f3b8ee;
+  text-shadow: 0 0 10px rgba(237,99,211,.85), 0 0 22px rgba(169,74,200,.5);
+  animation: sparkle-twinkle var(--d, 4s) ease-in-out var(--l, 0s) infinite;
+}
+.sparkles i.dot { width: 3px; height: 3px; border-radius: 50%; background: #f3b8ee; box-shadow: 0 0 8px 2px rgba(237,99,211,.6); font-size: 0; }
+@keyframes sparkle-twinkle {
+  0%, 100% { opacity: var(--o, .35); transform: scale(.8) rotate(0deg); }
+  50%      { opacity: calc(var(--o, .35) + .45); transform: scale(1.12) rotate(14deg); }
+}
+@media (prefers-reduced-motion: reduce) { .sparkles i { animation: none; opacity: var(--o, .35); } }
+
+/* ---------- محافظت ساده از نمونه‌کارها و لینک کپی‌رایت ---------- */
+.work img, .lb img { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
+.footer-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; opacity: .9; }
+.footer-bottom a:hover { opacity: 1; color: #ed63d3; }

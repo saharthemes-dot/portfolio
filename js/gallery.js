@@ -47,6 +47,7 @@
       var b = document.createElement("button");
       b.type = "button"; b.className = "work";
       var img = document.createElement("img");
+      img.draggable = false; img.oncontextmenu = function () { return false; };
       img.src = fix(w.image); img.loading = "lazy"; img.decoding = "async"; img.alt = w.title || "نمونه‌کار";
       b.appendChild(img);
       if (w.title) { var s = document.createElement("span"); s.textContent = w.title; b.appendChild(s); }
@@ -58,6 +59,7 @@
   moreBtn.onclick = function () { shown += PAGE; render(); };
 
   var lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg"), lbCap = document.getElementById("lbCap");
+  lbImg.draggable = false; lbImg.oncontextmenu = function () { return false; };
   function show() { var w = list[idx]; lbImg.src = fix(w.image); lbImg.alt = w.title || ""; lbCap.textContent = w.title || ""; }
   function open(i) { idx = i; show(); lb.hidden = false; document.body.style.overflow = "hidden"; }
   function close() { lb.hidden = true; document.body.style.overflow = ""; }
